@@ -66,9 +66,6 @@ type User = {
 };
 
 const u1: User = { UserName: "Himanshu" };
-<<<<<<< HEAD
-const u2: User = { UserName: "ASUS" , bio:"Asus.com" };
-=======
 const u2: User = { UserName: "ASUS", bio: "Asus.com" };
 
 type Config = {
@@ -86,4 +83,3 @@ const cfg: Config = {
 // cfg.appname="MasterJi"
 cfg.version = 1.1;
 // cfg.features="Standard."
->>>>>>> part-1
