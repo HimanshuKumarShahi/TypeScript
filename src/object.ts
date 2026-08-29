@@ -51,6 +51,7 @@ let bigCup = {
 console.log(smallCup === bigCup);
 
 type Brew = { brewTime: number };
+
 const coffee = {
   brewTime: 3,
   beans: "Arabica",
@@ -104,3 +105,18 @@ BuyingProduct({
   quantity: 5,
 });
 
+// Pick Working in TS
+
+type Dessert={
+  name?:string;
+  price?:number;
+  isAvailable:boolean;
+  ingredients:string[];
+}
+
+type DessertInfo = Pick<Dessert,"name" | "price">;
+
+const DessertOrder:DessertInfo={
+  name:"Rasgulla",
+  price:220
+}
