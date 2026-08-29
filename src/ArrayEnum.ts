@@ -21,7 +21,6 @@ const table: number[][] = [
   [4, 5, 6],
 ];
 
-
 // Tuples in TS
 
 let ChaiTuple: [string, number];
@@ -34,4 +33,50 @@ userInfo = ["Himanshu", 500, true];
 
 const location: readonly [number, number] = [28.56, 99.99];
 
-const item:[name:string , price:number] = ["Masala",30]
+const item: [name: string, price: number] = ["Masala", 30];
+
+// Enums in TS
+
+enum CupSize {
+  SMALL,
+  MEDIUM,
+  LARGE,
+}
+
+const size = CupSize.LARGE;
+
+enum Status {
+  PENDING = 100,
+  SERVED, // 101
+  CANCELLED, // 102
+}
+
+enum ChaiType {
+  MASALA = "Masala",
+  GINGER = "ginger",
+}
+
+function MakeChai(type: ChaiType) {
+  console.log(`Making :${type}`);
+}
+
+MakeChai(ChaiType.GINGER);
+MakeChai(ChaiType.MASALA);
+
+enum RandomEnum {
+  ID = 1,
+  NAME = "Chai",
+}
+
+const enum Sugars {
+  LOW = 1,
+  MEDIUM = 3,
+  LARGE = 5,
+}
+
+const sugarNeed = Sugars.LARGE;
+// const sugarNeed = Sugars.MEDIUM
+// const sugarNeed = Sugars.LOW
+
+const test1: [string, number] = ["chai", 101];
+test1.push("Masti");
