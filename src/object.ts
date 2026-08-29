@@ -120,3 +120,14 @@ const DessertOrder:DessertInfo={
   name:"Rasgulla",
   price:220
 }
+
+// Omit in TS
+
+type Books={
+  name:string;
+  price:number;
+  isAvailable:boolean;
+  Description:string;
+}
+
+type PublicBook = Omit<Books,"Description">;
