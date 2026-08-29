@@ -1,10 +1,10 @@
 function makeChai(type: string, cups: number) {
   console.log(`Making ${cups} cups of ${type}`);
 }
-makeChai("Lemon chai", 4);
+makeChai("Lemon chai", 2);
 
 function getPrice(): number {
-  return 29;
+  return 20;
 }
 
 function makeOrder(order: string) {
