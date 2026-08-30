@@ -78,3 +78,18 @@ class Info {
 const info = new Info();
 info.item = 11;
 
+class system {
+  static systeminfo = "OK 200";
+  constructor(public info: string) {}
+}
+console.log(system.systeminfo);
+
+abstract class Drink {
+  abstract make(): void;
+}
+
+class Ok extends Drink {
+  make() {
+    console.log("Drink Loo");
+  }
+}
