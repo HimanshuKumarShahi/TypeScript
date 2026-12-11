@@ -66,3 +66,28 @@ class UpiPayment implements PaymentGateway {
 }
 
 // type can alias anything—unions, primitives, tuples, functions, and objects.
+
+type RequestStatus = "Online" | "Loading" | "Success" | "Error";
+
+let currentStatus: RequestStatus = "Success";
+
+// Intersections (&) to Combine Types
+
+type Timestamps = {
+  createdAt: string;
+  updatedAt: string;
+};
+
+type Order = {
+  orderId: string;
+  total: number;
+};
+
+type SavedOrder = Order & Timestamps;
+
+const UserOrder: SavedOrder = {
+  orderId: "#58Ord_@3",
+  total: 4599,
+  createdAt: "2026-12-11T10:03:00Z",
+  updatedAt: "2026-12-11T10:07:00Z",
+};
