@@ -99,3 +99,16 @@ type Coordinates = [latitude: number, longitude: number];
 
 const userId: UserID = 4201;
 const location: Coordinates = [26.1, 85.3];
+
+// Pick, Omit, Partial
+
+type SearchHandler = (query: string, limit?: number) => Promise<string[]>;
+
+type ProductPreview = Pick<Product, "id" | "name">;
+
+const preview: ProductPreview = {
+  id: 101,
+  name: "ThinkPad",
+};
+
+console.log(preview);
