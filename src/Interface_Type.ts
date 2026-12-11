@@ -33,4 +33,23 @@ const admin: AdminUser = {
   canDeleteUsers: true,
 };
 
+// Unique to interface
+interface WindowConfig {
+  apiUrl: string;
+}
+
+interface WindowConfig {
+  timeout: number;
+}
+
+interface WindowConfig {
+  User?: string;
+}
+
+const config: WindowConfig = {
+  apiUrl: "https://kumar-himanshu.vercel.app",
+  timeout: 2000,
+  User: "Admin",
+};
+
 // type can alias anything—unions, primitives, tuples, functions, and objects.
