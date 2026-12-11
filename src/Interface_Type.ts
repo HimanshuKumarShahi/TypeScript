@@ -52,4 +52,17 @@ const config: WindowConfig = {
   User: "Admin",
 };
 
+// implements Guarantees that a class contains specific properties and methods.
+
+interface PaymentGateway {
+  pay(amount: number): boolean;
+}
+
+class UpiPayment implements PaymentGateway {
+  pay(amount: number): boolean {
+    console.log(`Paid ₹${amount} via UPI`);
+    return true;
+  }
+}
+
 // type can alias anything—unions, primitives, tuples, functions, and objects.
