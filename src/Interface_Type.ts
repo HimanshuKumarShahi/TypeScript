@@ -7,11 +7,30 @@ interface Product {
   discount?: number; // <-- Optional Property
 }
 
-const laptop:Product={
-    id:101,
-    name:"ThinkPad",
-    price:63999,
-    discount:2
+const laptop: Product = {
+  id: 101,
+  name: "ThinkPad",
+  price: 63999,
+  discount: 2,
+};
+
+// Inherit Properties from a base interface.
+
+interface User {
+  id: string;
+  email: string;
 }
+
+interface AdminUser extends User {
+  permissions: string[];
+  canDeleteUsers: boolean;
+}
+
+const admin: AdminUser = {
+  id: "2096",
+  email: "Interface@Type.com",
+  permissions: ["Read", "Write", "Edit"],
+  canDeleteUsers: true,
+};
 
 // type can alias anything—unions, primitives, tuples, functions, and objects.
