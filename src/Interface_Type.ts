@@ -70,6 +70,7 @@ class UpiPayment implements PaymentGateway {
 type RequestStatus = "Online" | "Loading" | "Success" | "Error";
 
 let currentStatus: RequestStatus = "Success";
+console.log(currentStatus);
 
 // Intersections (&) to Combine Types
 
@@ -91,3 +92,10 @@ const UserOrder: SavedOrder = {
   createdAt: "2026-12-11T10:03:00Z",
   updatedAt: "2026-12-11T10:07:00Z",
 };
+
+// Primitives and Tuples
+type UserID = string | number;
+type Coordinates = [latitude: number, longitude: number];
+
+const userId: UserID = 4201;
+const location: Coordinates = [26.1, 85.3];
